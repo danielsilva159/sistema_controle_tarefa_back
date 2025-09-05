@@ -1,0 +1,21 @@
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "nome": "João da Silva",
+  "email": "joao@email.com",
+  "senha": "123456"
+}
+###
+
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "email": "joao@email.com",
+  "senha": "123456"
+}
+###
+
+GET http://localhost:3000/tarefas
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJqb2FvQGVtYWlsLmNvbSIsImlhdCI6MTc1NTY0OTQxMiwiZXhwIjoxNzU1NzM1ODEyfQ.iwrdFRkqQb3buv3i4fMmWbSorFLf7JpixrXWt-IoAXg
